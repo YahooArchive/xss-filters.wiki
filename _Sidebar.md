@@ -1,7 +1,31 @@
-<!-- START wicked generated API -- please keep comment here to allow auto update -->
-
 #### API
-
-- [[module-xss-filters|module-xss-filters.API]]
-
-<!-- END wicked generated API -- please keep comment here to allow auto update -->
+- [[inHTMLComment(s)|Home#inHTMLComment]]
+- [[inHTMLData(s)|Home#inHTMLData]]
+- [[inDoubleQuotedAttr(s)|Home#inDoubleQuotedAttr]]
+- [[inSingleQuotedAttr(s)|Home#inSingleQuotedAttr]]
+- [[inUnQuotedAttr(s)|Home#inUnQuotedAttr]]
+- [[uriInHTMLComment(s)|Home#uriInHTMLComment]]
+- [[uriInHTMLData(s)|Home#uriInHTMLData]]
+- [[uriInDoubleQuotedAttr(s)|Home#uriInDoubleQuotedAttr]]
+- [[uriInSingleQuotedAttr(s)|Home#uriInSingleQuotedAttr]]
+- [[uriInUnQuotedAttr(s)|Home#uriInUnQuotedAttr]]
+- [[uriPathInHTMLComment(s)|Home#uriPathInHTMLComment]]
+- [[uriPathInHTMLData(s)|Home#uriPathInHTMLData]]
+- [[uriPathInDoubleQuotedAttr(s)|Home#uriPathInDoubleQuotedAttr]]
+- [[uriPathInSingleQuotedAttr(s)|Home#uriPathInSingleQuotedAttr]]
+- [[uriPathInUnQuotedAttr(s)|Home#uriPathInUnQuotedAttr]]
+- [[uriQueryInHTMLComment(s)|Home#uriQueryInHTMLComment]]
+- [[uriQueryInHTMLData(s)|Home#uriQueryInHTMLData]]
+- [[uriQueryInDoubleQuotedAttr(s)|Home#uriQueryInDoubleQuotedAttr]]
+- [[uriQueryInSingleQuotedAttr(s)|Home#uriQueryInSingleQuotedAttr]]
+- [[uriQueryInUnQuotedAttr(s)|Home#uriQueryInUnQuotedAttr]]
+- [[uriComponentInHTMLComment(s)|Home#uriComponentInHTMLComment]]
+- [[uriComponentInHTMLData(s)|Home#uriComponentInHTMLData]]
+- [[uriComponentInDoubleQuotedAttr(s)|Home#uriComponentInDoubleQuotedAttr]]
+- [[uriComponentInSingleQuotedAttr(s)|Home#uriComponentInSingleQuotedAttr]]
+- [[uriComponentInUnQuotedAttr(s)|Home#uriComponentInUnQuotedAttr]]
+- [[uriFragmentInHTMLComment(s)|Home#uriFragmentInHTMLComment]]
+- [[uriFragmentInHTMLData(s)|Home#uriFragmentInHTMLData]]
+- [[uriFragmentInDoubleQuotedAttr(s)|Home#uriFragmentInDoubleQuotedAttr]]
+- [[uriFragmentInSingleQuotedAttr(s)|Home#uriFragmentInSingleQuotedAttr]]
+- [[uriFragmentInUnQuotedAttr(s)|Home#uriFragmentInUnQuotedAttr]]
