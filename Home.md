@@ -1,34 +1,5 @@
-- Methods of xss-filters
-      - [inHTMLComment(s)](#inhtmlcomments)
-      - [inHTMLData(s)](#inhtmldatas)
-      - [inDoubleQuotedAttr(s)](#indoublequotedattrs)
-      - [inSingleQuotedAttr(s)](#insinglequotedattrs)
-      - [inUnQuotedAttr(s)](#inunquotedattrs)
-      - [uriInHTMLComment(s)](#uriinhtmlcomments)
-      - [uriInHTMLData(s)](#uriinhtmldatas)
-      - [uriInDoubleQuotedAttr(s)](#uriindoublequotedattrs)
-      - [uriInSingleQuotedAttr(s)](#uriinsinglequotedattrs)
-      - [uriInUnQuotedAttr(s)](#uriinunquotedattrs)
-      - [uriPathInHTMLComment(s)](#uripathinhtmlcomments)
-      - [uriPathInHTMLData(s)](#uripathinhtmldatas)
-      - [uriPathInDoubleQuotedAttr(s)](#uripathindoublequotedattrs)
-      - [uriPathInSingleQuotedAttr(s)](#uripathinsinglequotedattrs)
-      - [uriPathInUnQuotedAttr(s)](#uripathinunquotedattrs)
-      - [uriQueryInHTMLComment()](#uriqueryinhtmlcomment)
-      - [uriQueryInHTMLData()](#uriqueryinhtmldata)
-      - [uriQueryInDoubleQuotedAttr()](#uriqueryindoublequotedattr)
-      - [uriQueryInSingleQuotedAttr()](#uriqueryinsinglequotedattr)
-      - [uriQueryInUnQuotedAttr()](#uriqueryinunquotedattr)
-      - [uriComponentInHTMLComment(s)](#uricomponentinhtmlcomments)
-      - [uriComponentInHTMLData(s)](#uricomponentinhtmldatas)
-      - [uriComponentInDoubleQuotedAttr(s)](#uricomponentindoublequotedattrs)
-      - [uriComponentInSingleQuotedAttr(s)](#uricomponentinsinglequotedattrs)
-      - [uriComponentInUnQuotedAttr(s)](#uricomponentinunquotedattrs)
-      - [uriFragmentInHTMLComment()](#urifragmentinhtmlcomment)
-      - [uriFragmentInHTMLData()](#urifragmentinhtmldata)
-      - [uriFragmentInDoubleQuotedAttr(s)](#urifragmentindoublequotedattrs)
-      - [uriFragmentInSingleQuotedAttr(s)](#urifragmentinsinglequotedattrs)
-      - [uriFragmentInUnQuotedAttr(s)](#urifragmentinunquotedattrs)
+xss-filters API
+=========
 
 <dl>
 
@@ -38,7 +9,7 @@
 <dd>
 <div class="description">
 <p>This filter is to be placed in HTML Comment context to disable any attempts in closing the html comment state</p>
-<p>Notice: --&gt; and --!&gt; are the syntaxes to close html comment state, while string that ends with -, --, or --! will also enable state closing if the variable is extenally suffixed with -&gt; or &gt;.
+<p>Notice: --&gt; and --!&gt; are the syntaxes to close html comment state, while string that ends with -, --, or --! will also enable state closing if the variable is externally suffixed with -&gt; or &gt;.
 ']&gt;' and string that ends with ']' are changed to '] &gt;' and '] ' to disable Internet Explorer conditional comments, which are actually not part of the HTML 5 standard.</p>
 <ul>
 <li><a href="https://html.spec.whatwg.org/multipage/syntax.html#comment-state">HTML5 Comment State</a></li>
