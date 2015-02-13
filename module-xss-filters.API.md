@@ -54,9 +54,13 @@ xss-filters
 <div class="description"><p>Yahoo Secure XSS Filters - just sufficient output filtering to prevent XSS!</p></div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line52">line 52</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L52">lineno 52</a>
+</li>
+</ul></dd>
 </dl>
 </div>
 <h3 class="subsection-title">Methods</h3>
@@ -94,9 +98,13 @@ This filter is to be placed in HTML Attribute Value (double-quoted) state to enc
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line122">line 122</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L122">lineno 122</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -148,9 +156,13 @@ Type
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line77">line 77</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L77">lineno 77</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -199,9 +211,13 @@ Type
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line57">line 57</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L57">lineno 57</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -252,9 +268,13 @@ This filter is to be placed in HTML Attribute Value (single-quoted) state to enc
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line100">line 100</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L100">lineno 100</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -305,9 +325,13 @@ This filter is to be placed in HTML Attribute Value (unquoted) state to encode t
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line144">line 144</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L144">lineno 144</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -359,9 +383,13 @@ The correct order of encoders is thus: first window.encodeURIComponent(), then i
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line504">line 504</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L504">lineno 504</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -413,9 +441,13 @@ Type
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line583">line 583</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L583">lineno 583</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -468,9 +500,13 @@ Type
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line557">line 557</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L557">lineno 557</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -523,9 +559,13 @@ The correct order of encoders is thus: first window.encodeURIComponent(), then i
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line478">line 478</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L478">lineno 478</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -577,9 +617,13 @@ The correct order of encoders is thus: first the built-in encodeURIComponent(), 
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line531">line 531</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L531">lineno 531</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -631,9 +675,13 @@ The correct order of encoders is thus: first window.encodeURIComponent(), then i
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line636">line 636</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L636">lineno 636</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -660,9 +708,13 @@ Type
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line697">line 697</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L697">lineno 697</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -674,9 +726,13 @@ Type
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line689">line 689</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L689">lineno 689</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -713,9 +769,13 @@ The correct order of encoders is thus: first window.encodeURIComponent(), then i
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line610">line 610</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L610">lineno 610</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -767,9 +827,13 @@ The correct order of encoders is thus: first the built-in encodeURIComponent(), 
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line663">line 663</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L663">lineno 663</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -822,9 +886,13 @@ The correct order of encoders is thus: first window.encodeURI(), then inDoubleQu
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line194">line 194</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L194">lineno 194</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -877,9 +945,13 @@ Type
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line275">line 275</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L275">lineno 275</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -932,9 +1004,13 @@ Type
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line249">line 249</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L249">lineno 249</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -987,9 +1063,13 @@ The correct order of encoders is thus: first window.encodeURI(), then inSingleQu
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line167">line 167</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L167">lineno 167</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -1042,9 +1122,13 @@ The correct order of encoders is thus: first the built-in encodeURI(), then inUn
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line222">line 222</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L222">lineno 222</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -1096,9 +1180,13 @@ The correct order of encoders is thus: first window.encodeURI(), then inDoubleQu
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line331">line 331</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L331">lineno 331</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -1151,9 +1239,13 @@ Type
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line410">line 410</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L410">lineno 410</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -1206,9 +1298,13 @@ Type
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line384">line 384</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L384">lineno 384</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -1261,9 +1357,13 @@ The correct order of encoders is thus: first window.encodeURI(), then inSingleQu
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line305">line 305</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L305">lineno 305</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -1316,9 +1416,13 @@ The correct order of encoders is thus: first the built-in encodeURI(), then inUn
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line358">line 358</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L358">lineno 358</a>
+</li>
+</ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -1346,9 +1450,13 @@ Type
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line444">line 444</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L444">lineno 444</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -1360,9 +1468,13 @@ Type
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line468">line 468</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L468">lineno 468</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -1374,9 +1486,13 @@ Type
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line460">line 460</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L460">lineno 460</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -1388,9 +1504,13 @@ Type
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line436">line 436</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L436">lineno 436</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -1402,9 +1522,13 @@ Type
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="xss-filters.js.html">xss-filters.js</a>, <a href="xss-filters.js.html#line452">line 452</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js">xss-filters.js</a>
+<span>, </span>
+<a href="https://github.com/yahoo/xss-filters/blob/master/xss-filters.js#L452">lineno 452</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 </dl>
