@@ -5,7 +5,7 @@ For all the examples below, we use {{{ }}} to indicate output expression to ease
 <dl>
 
 <dt>
-<h3 class="name" id="inHTMLComment"><span class="type-signature">inHTMLComment</span>(s) &rarr; {string}</h3>
+<h3 class="name" name="inHTMLComment"><span class="type-signature">inHTMLComment</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
