@@ -1,3 +1,45 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+
+- [Module: xss-filters](#module-xss-filters)
+  - [
+xss-filters
+](#xss-filters)
+    - [Methods](#methods)
+      - [inDoubleQuotedAttr(s) → {string}](#indoublequotedattrs-→-string)
+      - [inHTMLComment(s) → {string}](#inhtmlcomments-→-string)
+      - [inHTMLData(s) → {string}](#inhtmldatas-→-string)
+      - [inSingleQuotedAttr(s) → {string}](#insinglequotedattrs-→-string)
+      - [inUnQuotedAttr(s) → {string}](#inunquotedattrs-→-string)
+      - [uriComponentInDoubleQuotedAttr(s) → {string}](#uricomponentindoublequotedattrs-→-string)
+      - [uriComponentInHTMLComment(s) → {string}](#uricomponentinhtmlcomments-→-string)
+      - [uriComponentInHTMLData(s) → {string}](#uricomponentinhtmldatas-→-string)
+      - [uriComponentInSingleQuotedAttr(s) → {string}](#uricomponentinsinglequotedattrs-→-string)
+      - [uriComponentInUnQuotedAttr(s) → {string}](#uricomponentinunquotedattrs-→-string)
+      - [uriFragmentInDoubleQuotedAttr(s) → {string}](#urifragmentindoublequotedattrs-→-string)
+      - [uriFragmentInHTMLComment()](#urifragmentinhtmlcomment)
+      - [uriFragmentInHTMLData()](#urifragmentinhtmldata)
+      - [uriFragmentInSingleQuotedAttr(s) → {string}](#urifragmentinsinglequotedattrs-→-string)
+      - [uriFragmentInUnQuotedAttr(s) → {string}](#urifragmentinunquotedattrs-→-string)
+      - [uriInDoubleQuotedAttr(s) → {string}](#uriindoublequotedattrs-→-string)
+      - [uriInHTMLComment(s) → {string}](#uriinhtmlcomments-→-string)
+      - [uriInHTMLData(s) → {string}](#uriinhtmldatas-→-string)
+      - [uriInSingleQuotedAttr(s) → {string}](#uriinsinglequotedattrs-→-string)
+      - [uriInUnQuotedAttr(s) → {string}](#uriinunquotedattrs-→-string)
+      - [uriPathInDoubleQuotedAttr(s) → {string}](#uripathindoublequotedattrs-→-string)
+      - [uriPathInHTMLComment(s) → {string}](#uripathinhtmlcomments-→-string)
+      - [uriPathInHTMLData(s) → {string}](#uripathinhtmldatas-→-string)
+      - [uriPathInSingleQuotedAttr(s) → {string}](#uripathinsinglequotedattrs-→-string)
+      - [uriPathInUnQuotedAttr(s) → {string}](#uripathinunquotedattrs-→-string)
+      - [uriQueryInDoubleQuotedAttr()](#uriqueryindoublequotedattr)
+      - [uriQueryInHTMLComment()](#uriqueryinhtmlcomment)
+      - [uriQueryInHTMLData()](#uriqueryinhtmldata)
+      - [uriQueryInSingleQuotedAttr()](#uriqueryinsinglequotedattr)
+      - [uriQueryInUnQuotedAttr()](#uriqueryinunquotedattr)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
 <h1 class="page-title">Module: xss-filters</h1>
