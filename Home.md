@@ -759,7 +759,7 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p>This is an alias of <a href="#uriPathInHTMLComment">uriPathInHTMLComment</a></p>
+<p>This is an alias of <a href="#uricomponentinhtmlcomments--string">uriPathInHTMLComment</a></p>
 </div>
 
 </dd>
@@ -768,7 +768,7 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p>This is an alias of <a href="#uriPathInHTMLData">uriPathInHTMLData</a></p>
+<p>This is an alias of <a href="#uricomponentinhtmldatas--string">uriPathInHTMLData</a></p>
 </div>
 
 </dd>
@@ -778,7 +778,7 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p>This is an alias of <a href="#uriPathInDoubleQuotedAttr">uriPathInDoubleQuotedAttr</a></p>
+<p>This is an alias of <a href="#uripathindoublequotedattrs--string">uriPathInDoubleQuotedAttr</a></p>
 </div>
 
 </dd>
@@ -787,7 +787,7 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p>This is an alias of <a href="#uriPathInSingleQuotedAttr">uriPathInSingleQuotedAttr</a></p>
+<p>This is an alias of <a href="#uripathinsinglequotedattrs--string">uriPathInSingleQuotedAttr</a></p>
 </div>
 
 </dd>
@@ -796,7 +796,7 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p>This is an alias of <a href="#uriPathInUnQuotedAttr">uriPathInUnQuotedAttr</a></p>
+<p>This is an alias of <a href="#uripathinunquotedattrs--string">uriPathInUnQuotedAttr</a></p>
 </div>
 
 </dd>
@@ -1056,7 +1056,7 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p>This is an alias of <a href="#uriComponentInHTMLComment">uriComponentInHTMLComment</a></p>
+<p>This is an alias of <a href="#uricomponentinhtmlcomments--string">uriComponentInHTMLComment</a></p>
 </div>
 
 </dd>
@@ -1065,7 +1065,7 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p>This is an alias of <a href="#uriComponentInHTMLData">uriComponentInHTMLData</a></p>
+<p>This is an alias of <a href="#uricomponentinhtmldatas--string">uriComponentInHTMLData</a></p>
 </div>
 
 </dd>
