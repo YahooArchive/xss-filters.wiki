@@ -614,7 +614,7 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p>This is an alias of <a href="module-xss-filters.html#uriComponentInHTMLComment"><code>module:xss-filters#uriComponentInHTMLComment</code></a></p>
+<p>This is an alias of <a href="module-xss-filters.html#uriComponentInHTMLComment">module:xss-filters#uriComponentInHTMLComment</a></p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
@@ -628,7 +628,7 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p>This is an alias of <a href="module-xss-filters.html#uriComponentInHTMLData"><code>module:xss-filters#uriComponentInHTMLData</code></a></p>
+<p>This is an alias of <a href="module-xss-filters.html#uriComponentInHTMLData">module:xss-filters#uriComponentInHTMLData</a></p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
@@ -1300,7 +1300,7 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p>This is an alias of <a href="module-xss-filters.html#uriPathInDoubleQuotedAttr"><code>module:xss-filters#uriPathInDoubleQuotedAttr</code></a></p>
+<p>This is an alias of <a href="module-xss-filters.html#uriPathInDoubleQuotedAttr">module:xss-filters#uriPathInDoubleQuotedAttr</a></p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
@@ -1314,7 +1314,7 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p>This is an alias of <a href="module-xss-filters.html#uriPathInHTMLComment"><code>module:xss-filters#uriPathInHTMLComment</code></a></p>
+<p>This is an alias of <a href="module-xss-filters.html#uriPathInHTMLComment">module:xss-filters#uriPathInHTMLComment</a></p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
@@ -1328,7 +1328,7 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p>This is an alias of <a href="module-xss-filters.html#uriPathInHTMLData"><code>module:xss-filters#uriPathInHTMLData</code></a></p>
+<p>This is an alias of <a href="module-xss-filters.html#uriPathInHTMLData">module:xss-filters#uriPathInHTMLData</a></p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
@@ -1342,7 +1342,7 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p>This is an alias of <a href="module-xss-filters.html#uriPathInSingleQuotedAttr"><code>module:xss-filters#uriPathInSingleQuotedAttr</code></a></p>
+<p>This is an alias of <a href="module-xss-filters.html#uriPathInSingleQuotedAttr">module:xss-filters#uriPathInSingleQuotedAttr</a></p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
@@ -1356,7 +1356,7 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p>This is an alias of <a href="module-xss-filters.html#uriPathInUnQuotedAttr"><code>module:xss-filters#uriPathInUnQuotedAttr</code></a></p>
+<p>This is an alias of <a href="module-xss-filters.html#uriPathInUnQuotedAttr">module:xss-filters#uriPathInUnQuotedAttr</a></p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
