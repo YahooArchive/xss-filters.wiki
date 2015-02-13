@@ -1,10 +1,11 @@
 xss-filters API
 =========
+For all the examples below, we use {{{ }}} to indicate output expression to ease illustrations
 
 <dl>
 
 <dt>
-<h3 class="name" id="inHTMLComment"><span class="type-signature"></span>inHTMLComment<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="inHTMLComment"><span class="type-signature">inHTMLComment</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -50,11 +51,11 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;!-- {{inHTMLComment(html_comment)}} --></code></pre>
+&lt;!-- {{{inHTMLComment html_comment}}} --></code></pre>
 </dd>
 
 <dt>
-<h3 class="name" id="inHTMLData"><span class="type-signature"></span>inHTMLData<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="inHTMLData"><span class="type-signature">inHTMLData</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -97,11 +98,11 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;textarea>{{inHTMLData(html_data)}}&lt;/textarea></code></pre>
+&lt;textarea>{{{inHTMLData html_data}}}&lt;/textarea></code></pre>
 </dd>
 
 <dt>
-<h3 class="name" id="inDoubleQuotedAttr"><span class="type-signature"></span>inDoubleQuotedAttr<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="inDoubleQuotedAttr"><span class="type-signature">inDoubleQuotedAttr</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -146,11 +147,11 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;input name="firstname" value="{{inDoubleQuotedAttr(firstname)}}" /></code></pre>
+&lt;input name="firstname" value="{{{inDoubleQuotedAttr firstname}}}" /></code></pre>
 </dd>
 
 <dt>
-<h3 class="name" id="inSingleQuotedAttr"><span class="type-signature"></span>inSingleQuotedAttr<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="inSingleQuotedAttr"><span class="type-signature">inSingleQuotedAttr</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -195,10 +196,10 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;input name='firstname' value='{{inSingleQuotedAttr(firstname)}}' /></code></pre>
+&lt;input name='firstname' value='{{{inSingleQuotedAttr firstname}}}' /></code></pre>
 </dd>
 <dt>
-<h3 class="name" id="inUnQuotedAttr"><span class="type-signature"></span>inUnQuotedAttr<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="inUnQuotedAttr"><span class="type-signature">inUnQuotedAttr</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -243,12 +244,12 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;input name="firstname" value={{inUnQuotedAttr(firstname)}} /></code></pre>
+&lt;input name="firstname" value={{{inUnQuotedAttr firstname}}} /></code></pre>
 </dd>
 
 
 <dt>
-<h3 class="name" id="uriInHTMLComment"><span class="type-signature"></span>uriInHTMLComment<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="uriInHTMLComment"><span class="type-signature">uriInHTMLComment</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -295,10 +296,10 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;!-- {{uriInHTMLComment(full_uri)}} --></code></pre>
+&lt;!-- {{{uriInHTMLComment full_uri}}} --></code></pre>
 </dd>
 <dt>
-<h3 class="name" id="uriInHTMLData"><span class="type-signature"></span>uriInHTMLData<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="uriInHTMLData"><span class="type-signature">uriInHTMLData</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -345,10 +346,10 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;a href="/somewhere">{{uriInHTMLData(full_uri)}}&lt;/a></code></pre>
+&lt;a href="/somewhere">{{{uriInHTMLData full_uri}}}&lt;/a></code></pre>
 </dd>
 <dt>
-<h3 class="name" id="uriInDoubleQuotedAttr"><span class="type-signature"></span>uriInDoubleQuotedAttr<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="uriInDoubleQuotedAttr"><span class="type-signature">uriInDoubleQuotedAttr</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -395,10 +396,10 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;a href="{{uriInDoubleQuotedAttr(full_uri)}}">link&lt;/a></code></pre>
+&lt;a href="{{{uriInDoubleQuotedAttr full_uri}}}">link&lt;/a></code></pre>
 </dd>
 <dt>
-<h3 class="name" id="uriInSingleQuotedAttr"><span class="type-signature"></span>uriInSingleQuotedAttr<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="uriInSingleQuotedAttr"><span class="type-signature">uriInSingleQuotedAttr</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -445,10 +446,10 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;a href='{{uriInSingleQuotedAttr(full_uri)}}'>link&lt;/a></code></pre>
+&lt;a href='{{{uriInSingleQuotedAttr full_uri}}}'>link&lt;/a></code></pre>
 </dd>
 <dt>
-<h3 class="name" id="uriInUnQuotedAttr"><span class="type-signature"></span>uriInUnQuotedAttr<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="uriInUnQuotedAttr"><span class="type-signature">uriInUnQuotedAttr</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -495,13 +496,13 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;a href={{uriInUnQuotedAttr(full_uri)}}>link&lt;/a></code></pre>
+&lt;a href={{{uriInUnQuotedAttr full_uri}}}>link&lt;/a></code></pre>
 </dd>
 
 
 
 <dt>
-<h3 class="name" id="uriPathInHTMLComment"><span class="type-signature"></span>uriPathInHTMLComment<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="uriPathInHTMLComment"><span class="type-signature">uriPathInHTMLComment</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -547,11 +548,11 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;!-- http://example.com/{{uriPathInHTMLComment(uri_path)}} -->
-&lt;!-- http://example.com/?{{uriQueryInHTMLComment(uri_query)}} --></code></pre>
+&lt;!-- http://example.com/{{{uriPathInHTMLComment uri_path}}} -->
+&lt;!-- http://example.com/?{{{uriQueryInHTMLComment uri_query}}} --></code></pre>
 </dd>
 <dt>
-<h3 class="name" id="uriPathInHTMLData"><span class="type-signature"></span>uriPathInHTMLData<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="uriPathInHTMLData"><span class="type-signature">uriPathInHTMLData</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -597,12 +598,12 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;a href="http://example.com/">http://example.com/{{uriPathInHTMLData(uri_path)}}&lt;/a>
-&lt;a href="http://example.com/">http://example.com/?{{uriQueryInHTMLData(uri_query)}}&lt;/a></code></pre>
+&lt;a href="http://example.com/">http://example.com/{{{uriPathInHTMLData uri_path}}}&lt;/a>
+&lt;a href="http://example.com/">http://example.com/?{{{uriQueryInHTMLData uri_query}}}&lt;/a></code></pre>
 </dd>
 
 <dt>
-<h3 class="name" id="uriPathInDoubleQuotedAttr"><span class="type-signature"></span>uriPathInDoubleQuotedAttr<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="uriPathInDoubleQuotedAttr"><span class="type-signature">uriPathInDoubleQuotedAttr</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -648,12 +649,12 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;a href="http://example.com/{{uriPathInDoubleQuotedAttr(uri_path)}}">link&lt;/a>
-&lt;a href="http://example.com/?{{uriQueryInDoubleQuotedAttr(uri_query)}}">link&lt;/a></code></pre>
+&lt;a href="http://example.com/{{{uriPathInDoubleQuotedAttr uri_path}}}">link&lt;/a>
+&lt;a href="http://example.com/?{{{uriQueryInDoubleQuotedAttr uri_query}}}">link&lt;/a></code></pre>
 </dd>
 
 <dt>
-<h3 class="name" id="uriPathInSingleQuotedAttr"><span class="type-signature"></span>uriPathInSingleQuotedAttr<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="uriPathInSingleQuotedAttr"><span class="type-signature">uriPathInSingleQuotedAttr</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -699,11 +700,11 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;a href='http://example.com/{{uriPathInSingleQuotedAttr(uri_path)}}'>link&lt;/a>
-&lt;a href='http://example.com/?{{uriQueryInSingleQuotedAttr(uri_query)}}'>link&lt;/a></code></pre>
+&lt;a href='http://example.com/{{{uriPathInSingleQuotedAttr uri_path}}}'>link&lt;/a>
+&lt;a href='http://example.com/?{{{uriQueryInSingleQuotedAttr uri_query}}}'>link&lt;/a></code></pre>
 </dd>
 <dt>
-<h3 class="name" id="uriPathInUnQuotedAttr"><span class="type-signature"></span>uriPathInUnQuotedAttr<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="uriPathInUnQuotedAttr"><span class="type-signature">uriPathInUnQuotedAttr</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -749,12 +750,12 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;a href=http://example.com/{{uriPathInUnQuotedAttr(uri_path)}}>link&lt;/a>
-&lt;a href=http://example.com/?{{uriQueryInUnQuotedAttr(uri_query)}}>link&lt;/a></code></pre>
+&lt;a href=http://example.com/{{{uriPathInUnQuotedAttr uri_path}}}>link&lt;/a>
+&lt;a href=http://example.com/?{{{uriQueryInUnQuotedAttr uri_query}}}>link&lt;/a></code></pre>
 </dd>
 
 <dt>
-<h3 class="name" id="uriQueryInHTMLComment"><span class="type-signature"></span>uriQueryInHTMLComment<span class="signature">()</span><span class="type-signature"></span></h3>
+<h3 class="name" id="uriQueryInHTMLComment"><span class="type-signature">uriQueryInHTMLComment</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -763,7 +764,7 @@ Type
 
 </dd>
 <dt>
-<h3 class="name" id="uriQueryInHTMLData"><span class="type-signature"></span>uriQueryInHTMLData<span class="signature">()</span><span class="type-signature"></span></h3>
+<h3 class="name" id="uriQueryInHTMLData"><span class="type-signature">uriQueryInHTMLData</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -773,7 +774,7 @@ Type
 </dd>
 
 <dt>
-<h3 class="name" id="uriQueryInDoubleQuotedAttr"><span class="type-signature"></span>uriQueryInDoubleQuotedAttr<span class="signature">()</span><span class="type-signature"></span></h3>
+<h3 class="name" id="uriQueryInDoubleQuotedAttr"><span class="type-signature">uriQueryInDoubleQuotedAttr</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -782,7 +783,7 @@ Type
 
 </dd>
 <dt>
-<h3 class="name" id="uriQueryInSingleQuotedAttr"><span class="type-signature"></span>uriQueryInSingleQuotedAttr<span class="signature">()</span><span class="type-signature"></span></h3>
+<h3 class="name" id="uriQueryInSingleQuotedAttr"><span class="type-signature">uriQueryInSingleQuotedAttr</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -791,7 +792,7 @@ Type
 
 </dd>
 <dt>
-<h3 class="name" id="uriQueryInUnQuotedAttr"><span class="type-signature"></span>uriQueryInUnQuotedAttr<span class="signature">()</span><span class="type-signature"></span></h3>
+<h3 class="name" id="uriQueryInUnQuotedAttr"><span class="type-signature">uriQueryInUnQuotedAttr</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -802,7 +803,7 @@ Type
 
 
 <dt>
-<h3 class="name" id="uriComponentInHTMLComment"><span class="type-signature"></span>uriComponentInHTMLComment<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="uriComponentInHTMLComment"><span class="type-signature">uriComponentInHTMLComment</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -848,11 +849,11 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;!-- http://example.com/?q={{uriComponentInHTMLComment(uri_component)}} -->
-&lt;!-- http://example.com/#{{uriComponentInHTMLComment(uri_fragment)}} --></code></pre>
+&lt;!-- http://example.com/?q={{{uriComponentInHTMLComment uri_component}}} -->
+&lt;!-- http://example.com/#{{{uriComponentInHTMLComment uri_fragment}}} --></code></pre>
 </dd>
 <dt>
-<h3 class="name" id="uriComponentInHTMLData"><span class="type-signature"></span>uriComponentInHTMLData<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="uriComponentInHTMLData"><span class="type-signature">uriComponentInHTMLData</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -898,12 +899,12 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;a href="http://example.com/">http://example.com/?q={{uriComponentInHTMLData(uri_component)}}&lt;/a>
-&lt;a href="http://example.com/">http://example.com/#{{uriComponentInHTMLData(uri_fragment)}}&lt;/a></code></pre>
+&lt;a href="http://example.com/">http://example.com/?q={{{uriComponentInHTMLData uri_component}}}&lt;/a>
+&lt;a href="http://example.com/">http://example.com/#{{{uriComponentInHTMLData uri_fragment}}}&lt;/a></code></pre>
 </dd>
 
 <dt>
-<h3 class="name" id="uriComponentInDoubleQuotedAttr"><span class="type-signature"></span>uriComponentInDoubleQuotedAttr<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="uriComponentInDoubleQuotedAttr"><span class="type-signature">uriComponentInDoubleQuotedAttr</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -949,10 +950,10 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;a href="http://example.com/?q={{uriComponentInDoubleQuotedAttr(uri_component)}}">link&lt;/a></code></pre>
+&lt;a href="http://example.com/?q={{{uriComponentInDoubleQuotedAttr uri_component}}}">link&lt;/a></code></pre>
 </dd>
 <dt>
-<h3 class="name" id="uriComponentInSingleQuotedAttr"><span class="type-signature"></span>uriComponentInSingleQuotedAttr<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="uriComponentInSingleQuotedAttr"><span class="type-signature">uriComponentInSingleQuotedAttr</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -998,10 +999,10 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;a href='http://example.com/?q={{uriComponentInSingleQuotedAttr(uri_component)}}'>link&lt;/a></code></pre>
+&lt;a href='http://example.com/?q={{{uriComponentInSingleQuotedAttr uri_component}}}'>link&lt;/a></code></pre>
 </dd>
 <dt>
-<h3 class="name" id="uriComponentInUnQuotedAttr"><span class="type-signature"></span>uriComponentInUnQuotedAttr<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="uriComponentInUnQuotedAttr"><span class="type-signature">uriComponentInUnQuotedAttr</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -1047,11 +1048,11 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;a href=http://example.com/?q={{uriComponentInUnQuotedAttr(uri_component)}}>link&lt;/a></code></pre>
+&lt;a href=http://example.com/?q={{{uriComponentInUnQuotedAttr uri_component}}}>link&lt;/a></code></pre>
 </dd>
 
 <dt>
-<h3 class="name" id="uriFragmentInHTMLComment"><span class="type-signature"></span>uriFragmentInHTMLComment<span class="signature">()</span><span class="type-signature"></span></h3>
+<h3 class="name" id="uriFragmentInHTMLComment"><span class="type-signature">uriFragmentInHTMLComment</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -1060,7 +1061,7 @@ Type
 
 </dd>
 <dt>
-<h3 class="name" id="uriFragmentInHTMLData"><span class="type-signature"></span>uriFragmentInHTMLData<span class="signature">()</span><span class="type-signature"></span></h3>
+<h3 class="name" id="uriFragmentInHTMLData"><span class="type-signature">uriFragmentInHTMLData</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -1070,7 +1071,7 @@ Type
 </dd>
 
 <dt>
-<h3 class="name" id="uriFragmentInDoubleQuotedAttr"><span class="type-signature"></span>uriFragmentInDoubleQuotedAttr<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="uriFragmentInDoubleQuotedAttr"><span class="type-signature">uriFragmentInDoubleQuotedAttr</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -1116,11 +1117,11 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;a href="http://example.com/#{{uriFragmentInDoubleQuotedAttr(uri_fragment)}}">link&lt;/a></code></pre>
+&lt;a href="http://example.com/#{{{uriFragmentInDoubleQuotedAttr uri_fragment}}}">link&lt;/a></code></pre>
 </dd>
 
 <dt>
-<h3 class="name" id="uriFragmentInSingleQuotedAttr"><span class="type-signature"></span>uriFragmentInSingleQuotedAttr<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="uriFragmentInSingleQuotedAttr"><span class="type-signature">uriFragmentInSingleQuotedAttr</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -1166,10 +1167,10 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;a href='http://example.com/#{{uriFragmentInSingleQuotedAttr(uri_fragment)}}'>link&lt;/a></code></pre>
+&lt;a href='http://example.com/#{{{uriFragmentInSingleQuotedAttr uri_fragment}}}'>link&lt;/a></code></pre>
 </dd>
 <dt>
-<h3 class="name" id="uriFragmentInUnQuotedAttr"><span class="type-signature"></span>uriFragmentInUnQuotedAttr<span class="signature">(s)</span><span class="type-signature"> &rarr; {string}</span></h3>
+<h3 class="name" id="uriFragmentInUnQuotedAttr"><span class="type-signature">uriFragmentInUnQuotedAttr</span>(s) &rarr; {string}</h3>
 </dt>
 <dd>
 <div class="description">
@@ -1215,7 +1216,7 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;a href=http://example.com/#{{uriFragmentInUnQuotedAttr(uri_fragment)}}>link&lt;/a></code></pre>
+&lt;a href=http://example.com/#{{{uriFragmentInUnQuotedAttr uri_fragment}}}>link&lt;/a></code></pre>
 </dd>
 
 
