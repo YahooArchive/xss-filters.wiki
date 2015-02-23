@@ -106,7 +106,7 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p></p><p class="warning">Warning: This is NOT designed for any onX (e.g., onclick) attribtues!</p><p></p>
+<p></p><p class="warning">Warning: This is NOT designed for any onX (e.g., onclick) attributes!</p><p></p>
 <p></p><p class="warning">Warning: If you're working on URI/components, use the more specific uri___InDoubleQuotedAttr filter </p>
 This filter is to be placed in HTML Attribute Value (double-quoted) state to encode all single-quote characters into '&amp;&quot;'<p></p>
 <ul>
@@ -155,7 +155,7 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p></p><p class="warning">Warning: This is NOT designed for any onX (e.g., onclick) attribtues!</p><p></p>
+<p></p><p class="warning">Warning: This is NOT designed for any onX (e.g., onclick) attributes!</p><p></p>
 <p></p><p class="warning">Warning: If you're working on URI/components, use the more specific uri___InSingleQuotedAttr filter </p>
 This filter is to be placed in HTML Attribute Value (single-quoted) state to encode all single-quote characters into '&amp;''<p></p>
 <ul>
@@ -203,7 +203,7 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p></p><p class="warning">Warning: This is NOT designed for any onX (e.g., onclick) attribtues!</p><p></p>
+<p></p><p class="warning">Warning: This is NOT designed for any onX (e.g., onclick) attributes!</p><p></p>
 <p></p><p class="warning">Warning: If you're working on URI/components, use the more specific uri___InUnQuotedAttr filter </p>
 This filter is to be placed in HTML Attribute Value (unquoted) state to encode tab, LF, FF, space, and '&gt;' into their equivalent HTML entity representations.<p></p>
 <ul>
