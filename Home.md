@@ -184,7 +184,7 @@ This filter is to be placed in HTML Attribute Value (single-quoted) state to enc
 
 <h5>Returns:</h5>
 <div class="param-desc">
-<p>The string s with any single-quote characters encoded into '&amp;''.</p>
+<p>The string s with any single-quote characters encoded into '&amp;'.</p>
 </div>
 <dl>
 <dt>
@@ -232,7 +232,7 @@ This filter is to be placed in HTML Attribute Value (unquoted) state to encode t
 
 <h5>Returns:</h5>
 <div class="param-desc">
-<p>The string s with any tab, LF, FF, space, and '&gt;' encoded.</p>
+<p>The string s with any tab, LF, FF, space, and '>' encoded. If the first char is either ' " or `, it is also encoded. If an empty string is encountered, return a NULL character '\u0000'.</p>
 </div>
 <dl>
 <dt>
@@ -557,7 +557,7 @@ Type
 <dd>
 <div class="description">
 <p>This filter is to be placed in HTML Data state for a URI Path/Query or relative URI.</p>
-<p>Notice: The actual implmentation skips inHTMLData(), since '&lt;' is already encoded as '%3C' by encodeURI().</p>
+<p>Notice: The actual implementation skips inHTMLData(), since '&lt;' is already encoded as '%3C' by encodeURI().</p>
 <ul>
 <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURI">encodeURI | MDN</a></li>
 <li><a href="http://tools.ietf.org/html/rfc3986">RFC 3986</a></li>
