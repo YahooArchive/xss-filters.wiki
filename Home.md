@@ -9,11 +9,17 @@ For all the examples below, we use {{{ }}} to indicate output expression to ease
 </dt>
 <dd>
 <div class="description">
-<p>This filter is to be placed in HTML Comment context to disable any attempts in closing the html comment state</p>
-<p>Notice: --&gt; and --!&gt; are the syntaxes to close html comment state, while string that ends with -, --, or --! will also enable state closing if the variable is externally suffixed with -&gt; or &gt;.
-']&gt;' and string that ends with ']' are changed to '] &gt;' and '] ' to disable Internet Explorer conditional comments, which are actually not part of the HTML 5 standard.</p>
+<p>This filter is to be placed in HTML Comment context</p>
 <ul>
+<li><a href="http://shazzer.co.uk/vector/Characters-that-close-a-HTML-comment-3">Shazzer - Closing comments for -.-></a>
+<li><a href="http://shazzer.co.uk/vector/Characters-that-close-a-HTML-comment">Shazzer - Closing comments for --.></a>
+<li><a href="http://shazzer.co.uk/vector/Characters-that-close-a-HTML-comment-0021">Shazzer - Closing comments for .></a>
+<li><a href="https://html.spec.whatwg.org/multipage/syntax.html#comment-start-state">HTML5 Comment Start State</a></li>
+<li><a href="https://html.spec.whatwg.org/multipage/syntax.html#comment-start-dash-state">HTML5 Comment Start Dash State</a></li>
 <li><a href="https://html.spec.whatwg.org/multipage/syntax.html#comment-state">HTML5 Comment State</a></li>
+<li><a href="https://html.spec.whatwg.org/multipage/syntax.html#comment-end-dash-state">HTML5 Comment End Dash State</a></li>
+<li><a href="https://html.spec.whatwg.org/multipage/syntax.html#comment-end-state">HTML5 Comment End State</a></li>
+<li><a href="https://html.spec.whatwg.org/multipage/syntax.html#comment-end-bang-state">HTML5 Comment End Bang State</a></li>
 <li><a href="http://msdn.microsoft.com/en-us/library/ms537512%28v=vs.85%29.aspx">Conditional Comments in Internet Explorer</a></li>
 </ul>
 </div>
@@ -39,7 +45,7 @@ For all the examples below, we use {{{ }}} to indicate output expression to ease
 
 <h5>Returns:</h5>
 <div class="param-desc">
-<p>The string s with '--&gt;', '--!&gt;', ']&gt;' respectively replaced with '-- &gt;', '--! &gt;', '] &gt;'. In addition, a space is appened to those string s that ends with '-', '--', '--!', and ']'.</p>
+<p>All NULL characters in s are first replaced with \uFFFD. If s contains -->, --!>, or starts with -*>, insert a space right before > to stop state breaking at &lt;!--{{{yc s}}}. If s ends with --!, --, or -, append a space to stop collaborative state breaking at {{{yc s}}}>, {{{yc s}}}!>, {{{yc s}}}-!>, {{{yc s}}}->. If s contains ]> or ends with ], append a space after ] is verified in IE to stop IE conditional comments.</p>
 </div>
 <dl>
 <dt>
@@ -98,7 +104,7 @@ Type
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>// output context to be applied by this filter.
-&lt;textarea>{{{inHTMLData html_data}}}&lt;/textarea></code></pre>
+&lt;div>{{{inHTMLData htmlData}}}&lt;/div></code></pre>
 </dd>
 
 <dt>
@@ -203,11 +209,23 @@ Type
 </dt>
 <dd>
 <div class="description">
-<p></p><p class="warning">Warning: This is NOT designed for any onX (e.g., onclick) attributes!</p><p></p>
-<p></p><p class="warning">Warning: If you're working on URI/components, use the more specific uri___InUnQuotedAttr filter </p>
-This filter is to be placed in HTML Attribute Value (unquoted) state to encode tab, LF, FF, space, and '&gt;' into their equivalent HTML entity representations.<p></p>
+<p class="warning">Warning: This is NOT designed for any onX (e.g., onclick) attributes!</p><p></p>
+<p class="warning">Warning: If you're working on URI/components, use the more specific uri___InUnQuotedAttr filter </p>
+<p>Regarding \uFFFD injection, given <input id={{{id}}} name="passwd">,<br/>
+       Rationale 1: our belief is that developers wouldn't expect when id equals an
+         empty string would result in ' name="passwd"' rendered as 
+         attribute value, even though this is how HTML5 is specified.<br/>
+       Rationale 2: an empty or all null string (for IE) can 
+         effectively alter its immediate subsequent state, we choose
+         \uFFFD to end the unquoted attr 
+         state, which therefore will not mess up later contexts.<br/>
+       Rationale 3: Since IE 6, it is verified that NULL chars are stripped.<br/>
+       Reference: https://html.spec.whatwg.org/multipage/syntax.html#attribute-value-(unquoted)-state</p>
 <ul>
 <li><a href="https://html.spec.whatwg.org/multipage/syntax.html#attribute-value-(unquoted)-state">HTML5 Attribute Value (Unquoted) State</a></li>
+<li><a href="https://html.spec.whatwg.org/multipage/syntax.html#before-attribute-value-state">HTML5 Before Attribute Value State</a></li>
+<li><a href="http://shazzer.co.uk/database/All/Characters-which-break-attributes-without-quotes">Shazzer - Characters-which-break-attributes-without-quotes</a></li>
+<li><a href="http://shazzer.co.uk/vector/Characters-allowed-attribute-quote">Shazzer - Characters-allowed-attribute-quote</a></li>
 </ul>
 </div>
 <h5>Parameters:</h5>
@@ -304,7 +322,7 @@ Type
 <dd>
 <div class="description">
 <p>This filter is to be placed in HTML Data state for an <strong>absolute</strong> URI.</p>
-<p>Notice: The actual implmentation skips inHTMLData(), since '&lt;' is already encoded as '%3C' by encodeURI().</p>
+<p>Notice: The actual implementation skips inHTMLData(), since '&lt;' is already encoded as '%3C' by encodeURI().</p>
 <p>Notice: This filter is IPv6 friendly by not encoding '[' and ']'.</p>
 <ul>
 <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURI">encodeURI | MDN</a></li>
@@ -858,7 +876,7 @@ Type
 <dd>
 <div class="description">
 <p>This filter is to be placed in HTML Data state for a URI Component.</p>
-<p>Notice: The actual implmentation skips inHTMLData(), since '&lt;' is already encoded as '%3C' by encodeURIComponent().</p>
+<p>Notice: The actual implementation skips inHTMLData(), since '&lt;' is already encoded as '%3C' by encodeURIComponent().</p>
 <ul>
 <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent">encodeURIComponent | MDN</a></li>
 <li><a href="http://tools.ietf.org/html/rfc3986">RFC 3986</a></li>
