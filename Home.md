@@ -211,7 +211,7 @@ Type
 <div class="description">
 <p class="warning">Warning: This is NOT designed for any onX (e.g., onclick) attributes!</p><p></p>
 <p class="warning">Warning: If you're working on URI/components, use the more specific uri___InUnQuotedAttr filter </p>
-<p>Regarding \uFFFD injection, given <input id={{{id}}} name="passwd">,<br/>
+<p>Regarding \uFFFD injection, given &lt;input id={{{id}}} name="passwd">,<br/>
        Rationale 1: our belief is that developers wouldn't expect when id equals an
          empty string would result in ' name="passwd"' rendered as 
          attribute value, even though this is how HTML5 is specified.<br/>
