@@ -212,14 +212,10 @@ Type
 <p class="warning">Warning: This is NOT designed for any onX (e.g., onclick) attributes!</p><p></p>
 <p class="warning">Warning: If you're working on URI/components, use the more specific uri___InUnQuotedAttr filter </p>
 <p>Regarding \uFFFD injection, given &lt;input id={{{id}}} name="passwd">,<br/>
-       Rationale 1: our belief is that developers wouldn't expect when id equals an
-         empty string would result in ' name="passwd"' rendered as 
-         attribute value, even though this is how HTML5 is specified.<br/>
-       Rationale 2: an empty or all null string (for IE) can 
-         effectively alter its immediate subsequent state, we choose
-         \uFFFD to end the unquoted attr 
-         state, which therefore will not mess up later contexts.<br/>
-       Rationale 3: Since IE 6, it is verified that NULL chars are stripped.<br/>
+       Rationale 1: When id is empty, there remains only one attribute, where id=' name="passwd"' according to the HTML 5 specification. But we believe this is not what the developers expect.<br/>
+       Rationale 2: In IE 6 or up, NULL chars are stripped before parsing.<br/>
+       Rationale 3: Given an empty or null inputs (for IE), the subsequent contexts would be altered as discussed. We thus mitigate this replacing empty and nulls with \uFFFD, so that they won't mess up later contexts.<br/>
+       
        Reference: https://html.spec.whatwg.org/multipage/syntax.html#attribute-value-(unquoted)-state</p>
 <ul>
 <li><a href="https://html.spec.whatwg.org/multipage/syntax.html#attribute-value-(unquoted)-state">HTML5 Attribute Value (Unquoted) State</a></li>
@@ -250,7 +246,7 @@ Type
 
 <h5>Returns:</h5>
 <div class="param-desc">
-<p>The string s with any tab, LF, FF, space, and '>' encoded. If the first char is either ' " or `, it is also encoded. If an empty string is encountered, return a NULL character '\u0000'.</p>
+<p>If s contains any state breaking chars (\t, \n, \v, \f, \r, space, null, ', ", `, <, >, and =), they are escaped and encoded into their equivalent HTML entity representations. If the string is empty, inject a \uFFFD character.</p>
 </div>
 <dl>
 <dt>
